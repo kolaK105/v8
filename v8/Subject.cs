@@ -1,0 +1,1 @@
+﻿public enum Subject { Math, Physics, History, CS }
